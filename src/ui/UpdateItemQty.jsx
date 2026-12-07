@@ -7,9 +7,9 @@ export default function UpdateItemQty({pizzaId}) {
     const qtyPerPizza = useSelector(getQtyPerPizza(pizzaId))
     
     return (
-         <div className="flex items-center gap-1 mx-4">
+         <div className="flex items-center gap-2 mx-4">
           <Button type='circle' onClick={() => dispatch(IncreaseQty(pizzaId))}> + </Button>
-          <span className="text-xl font-bold">{qtyPerPizza}</span>
+          <span className="text-xl font-bold sm:text-2xl">{qtyPerPizza}</span>
           <Button type='circle' onClick={() => dispatch(DecreaseQty(pizzaId))}> - </Button>
         </div>
     )

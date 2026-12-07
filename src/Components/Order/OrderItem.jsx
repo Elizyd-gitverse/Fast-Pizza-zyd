@@ -4,7 +4,7 @@ function OrderItem({ item, isLoadingIngredients, ingredients }) {
   const { quantity, name, totalPrice } = item;
 
   return (
-    <li className="py-3 px-2 text-lg">
+    <li className="py-3 px-2 text-lg  ">
       <div className="flex justify-between">
         <p>
           <span>{quantity}&times;</span> {name}

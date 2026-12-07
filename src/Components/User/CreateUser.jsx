@@ -19,10 +19,10 @@ function CreateUser() {
 
   return (
     <form onSubmit={handleSubmit} className='flex flex-col items-center'>
-      <p>👋 Welcome! Please start by telling us your name:</p>
+      <p className='text-xl sm:text-3xl'>👋 Welcome! Please start by telling us your name:</p>
 
       <input
-        className='input mt-3 mb-6'
+        className='input mt-3 mb-6 sm:mt-6 sm:text-xl sm:p-6 sm:w-xl'
         type="text"
         placeholder="Your full name"
         value={username}

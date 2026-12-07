@@ -19,9 +19,9 @@ function Cart() {
   
   return (
     <div>
-      <Link to='/menu' className='text-base text-blue-500 hover:text-blue-700 hover:underline duration-100'>&larr; Back to menu</Link>
+      <Link to='/menu' className='text-base sm:text-2xl text-blue-500 hover:text-blue-700 hover:underline duration-100'>&larr; Back to menu</Link>
 
-      <h2 className='text-xl font-bold mt-8 mb-4'>Your cart, {fullName}</h2>
+      <h2 className='text-xl sm:text-4xl font-bold mt-8 mb-4'>Your cart, {fullName}</h2>
 
       <ul className='divide-y divide-stone-300 border-b border-stone-300'>
         {cart.map(pizza => <CartItem key={pizza.pizzaId} item={pizza}/>)}

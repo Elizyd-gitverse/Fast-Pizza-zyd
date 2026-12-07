@@ -41,31 +41,31 @@ function Order() {
   return (
      <div>
       <div className="flex items-center justify-between mt-3 mb-5">
-        <h2 className="text-xl font-extrabold">Order #<span className='font-[Rubik] font-bold'>{id}</span> Status</h2>
+        <h2 className="text-xl font-bold ">Order #<span className='font-[Rubik] font-extrabold'>{id}</span> Status</h2>
 
         <div className="flex items-center gap-4">
-          {priority && <span className="rounded-full py-1.5 px-6 bg-red-500 text-stone-100 text-lg font-bold">Priority</span>}
-          <span className="py-1.5 px-6 text-lg bg-green-500 rounded-full  text-stone-100 font-bold">{status} order</span>
+          {priority && <span className="rounded-full py-1.5 px-6 bg-red-500 text-stone-100 text-lg  font-bold">Priority</span>}
+          <span className="py-1.5 px-6 text-lg bg-green-500 rounded-full  text-stone-100 font-bold ">{status} order</span>
         </div>
       </div>
 
-      <div className="bg-neutral-200 py-6 px-4 flex items-center justify-between font-[Rubik] my-8 text-lg">
+      <div className="bg-neutral-200  py-6 px-4 flex items-center justify-between font-[Rubik] my-8 text-lg  ">
         <p>
           {deliveryIn >= 0
             ? `Only ${deliveryIn} minutes left 😃`
             : "Order should have arrived"}
         </p>
-        <p className="text-stone-500 text-base">( Estimated delivery: {formatDate(estimatedDelivery)} )</p>
+        <p className="text-stone-500 text-base ">( Estimated delivery: {formatDate(estimatedDelivery)} )</p>
       </div>
 
       <ul className="divide-stone-300 divide-y border-b border-b-stone-300 border-t border-t-stone-300">
         {cart.map(item => <OrderItem key={item.pizzaId} item={item} isLoadingIngredients={fetcher.state === 'loading'} ingredients={fetcher?.data?.find(pizza => pizza.id === item.pizzaId).ingredients}/>)}
       </ul>
 
-      <div className="bg-neutral-200 py-6 px-4 flex flex-col gap-2 text-sm font-[Rubik] my-8">
-        <p className="text-stone-600 text-base">Price pizza: {formatCurrency(orderPrice)}</p>
-        {priority && <p className="text-stone-600 text-base">Price priority: {formatCurrency(priorityPrice)}</p>}
-        <p className="text-stone-900 text-xl">To pay on delivery: {formatCurrency(orderPrice + priorityPrice)}</p>
+      <div className="bg-neutral-200 py-6 px-4 flex flex-col gap-2 text-xl  font-[Rubik] my-8 ">
+        <p className="text-stone-600">Price pizza: {formatCurrency(orderPrice)}</p>
+        {priority && <p className="text-stone-600">Price priority: {formatCurrency(priorityPrice)}</p>}
+        <p className="text-stone-900 text-2xl ">To pay on delivery: {formatCurrency(orderPrice + priorityPrice)}</p>
       </div>
     </div>
   );

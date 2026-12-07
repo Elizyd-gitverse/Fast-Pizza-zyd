@@ -36,7 +36,7 @@ html {
 
 @layer components {
   .input {
-    @apply bg-yellow-100 text-stone-950 py-3 px-8 rounded-full border border-stone-300 text-sm transition-all duration-300 placeholder:text-stone-400 focus:outline-none focus:ring focus:ring-yellow-300 focus:ring-offset-2 w-72 
+    @apply bg-yellow-100 text-stone-950 py-3 px-8 rounded-full border border-stone-300 text-sm transition-all duration-300 placeholder:text-stone-400 focus:outline-none focus:ring focus:ring-yellow-300 focus:ring-offset-2 w-72 sm:text-2xl sm:p-6 
   }
 }
 

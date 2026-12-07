@@ -26,10 +26,10 @@ function MenuItem({ pizza }) {
   <li className='flex px-2 py-2 gap-5'>
       <img className={`h-40 ${soldOut ? 'opacity-70 grayscale' : ''}`} src={imageUrl} alt={name} />
       <div className='flex flex-col grow'>
-        <p className='text-2xl font-bold mb-0.5'>{name}</p>
-        <p className='text-stone-500 font-[Rubik] capitalize text-xl space-4'>{ingredients.join(', ')}</p>
-        <div className='my-auto text-stone-600 font-[Rubik] text-[16px] flex items-center justify-between'>
-          <p className='text-2xl'>{formatCurrency(unitPrice)}</p>
+        <p className='text-2xl sm:text-3xl font-bold mb-0.5'>{name}</p>
+        <p className='text-stone-500 sm:text-2xl font-[Rubik] capitalize text-xl space-4 mt-1'>{ingredients.join(', ')}</p>
+        <div className='mt-auto text-stone-600 font-[Rubik] text-[16px] flex items-center justify-between '>
+          <p className='text-2xl sm:text-3xl'>{formatCurrency(unitPrice)}</p>
           <div className='flex'>
 
             {isInCart ? 

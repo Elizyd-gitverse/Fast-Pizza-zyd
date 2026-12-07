@@ -31,7 +31,7 @@ export default function AppLayout() {
 
 
           <div className="overflow-scroll overflow-x-hidden">
-            <main className="mx-auto max-w-3xl px-6 py-4">
+            <main className="mx-auto max-w-4xl xs:max-w-6xl px-6 py-4">
                {isLoading ? <Loader /> : <Outlet />} 
             </main>
           </div>
