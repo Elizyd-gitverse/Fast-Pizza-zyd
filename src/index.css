@@ -1,8 +1,37 @@
 @import "tailwindcss";
 
 
+html {
+  font-size: 62.5%;
+}
+
+/* tablet */
+@media(max-width: 62em) {
+  html {
+  font-size: 56%;
+}
+}
+
+/* tablet */
+@media(max-width: 48em) {
+  html {
+  font-size: 50%;
+}
+}
+
+/* tablet */
+@media(max-width: 34em) {
+  html {
+  font-size: 46%;
+ }
+}
+
 @theme {
   --font-body: 'Merienda', sans-serif;
+  --breakpoint-xs: 34em; 
+  --breakpoint-sm: 48em;
+  --breakpoint-md: 62em;
+  --breakpoint-lg: 75em;
 }
 
 @layer components {

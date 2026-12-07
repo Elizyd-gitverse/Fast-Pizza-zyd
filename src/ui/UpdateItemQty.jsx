@@ -9,7 +9,7 @@ export default function UpdateItemQty({pizzaId}) {
     return (
          <div className="flex items-center gap-1 mx-4">
           <Button type='small' onClick={() => dispatch(IncreaseQty(pizzaId))}> + </Button>
-          <span>{qtyPerPizza}</span>
+          <span className="text-lg font-bold">{qtyPerPizza}</span>
           <Button type='small' onClick={() => dispatch(DecreaseQty(pizzaId))}> - </Button>
         </div>
     )

@@ -6,8 +6,8 @@ export default function Button({children, type, disabled, onClick, to}) {
     const style = {
         primary: base + ' px-4 py-2 text-l font-bold bg-yellow-400 hover:bg-yellow-300',
         small: base + ' px-3 py-1.5 text-xs font-[500] bg-yellow-400 hover:bg-yellow-300 font-[Rubik]',
-        soldout: base + ' px-3 py-1.5 text-xs font-[500] bg-stone-400 hover:bg-stone-400 disabled:cursor-not-allowed',
         remove: base +  ' px-3 py-1.5 text-xs font-[500] bg-red-400 hover:bg-red-300 font-[Rubik]',
+        soldout: base + ' px-3 py-1.5 text-xs font-[500] bg-stone-400 hover:bg-stone-400 disabled:cursor-not-allowed',
         clear:'rounded-full px-4 py-2 text-l font-bold bg-stone-200 border border-stone-300 hover:bg-red-300 hover:text-stone-900 text-stone-500 duration-500'
     }
 
