@@ -19,7 +19,7 @@ function Cart() {
   
   return (
     <div>
-      <Link to='/menu' className='text-sm text-blue-500 hover:text-blue-700 hover:underline duration-100'>&larr; Back to menu</Link>
+      <Link to='/menu' className='text-base text-blue-500 hover:text-blue-700 hover:underline duration-100'>&larr; Back to menu</Link>
 
       <h2 className='text-xl font-bold mt-8 mb-4'>Your cart, {fullName}</h2>
 

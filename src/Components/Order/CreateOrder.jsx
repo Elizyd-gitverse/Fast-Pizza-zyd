@@ -28,20 +28,20 @@ function CreateOrder() {
       <h2 className="text-xl font-bold mt-4 mb-8">Ready to order? Let's go!</h2>
       <Form method="POST" action="/order"> 
         <div className="flex items-center gap-8 mt-6">
-          <label className="basis-30">First Name</label>
+          <label className="basis-30 text-lg">First Name</label>
           <input  type="text" name="customer" className="input grow" required />
         </div>
 
         <div className="flex items-center gap-8 mt-6">
-          <label className="basis-30">Phone number</label>
+          <label className="basis-30 text-lg">Phone number</label>
           <div className="grow ">
           <input type="tel" name="phone" className="input w-full" required />
-          {error && <p className="px-2 py-1 text-xs bg-red-200 font-bold text-red-500 rounded-lg mx-4 mt-2">{error}</p>}
+          {error && <p className="px-2 py-1 text-sm bg-red-200 font-bold text-red-500 rounded-lg mx-4 mt-2">{error}</p>}
           </div>
         </div>
 
         <div className="flex items-center gap-8 mt-6">
-          <label className="basis-30">Address</label>
+          <label className="basis-30 text-lg">Address</label>
           <input type="text" name="address" className=" input grow" required />
         </div>
 
@@ -54,7 +54,7 @@ function CreateOrder() {
             onChange={(e) => setWithPriority(e.target.checked)}
           />
           <input type="hidden" name="cart" defaultValue={JSON.stringify(cart)}/>
-          <label htmlFor="priority">Want to yo give your order priority?</label>
+          <label htmlFor="priority" className="text-lg">Want to yo give your order priority?</label>
         </div>
 
         <div className="flex gap-6">
