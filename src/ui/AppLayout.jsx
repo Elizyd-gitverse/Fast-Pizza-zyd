@@ -26,7 +26,7 @@ export default function AppLayout() {
    }, [fullName,navigate])
   
     return (
-        <div className="h-screen grid grid-rows-[auto_1fr_auto] bg-stone-100">
+        <div className="h-dvh grid grid-rows-[auto_1fr_auto] bg-stone-100">
           <Header />
 
 
